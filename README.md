@@ -352,7 +352,7 @@ Runs on `http://localhost:3000`
 #### Using FastAPI (Manual Implementation)
 
 ```python
-ffrom fastapi import FastAPI, Header
+from fastapi import FastAPI, Header
 from fastapi.responses import JSONResponse
 from typing import Optional, Dict, Any
 import uuid
